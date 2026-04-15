@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSM - Conectando el Mundo a tu Empresa | Telecomunicaciones Mérida</title>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i data-lucide="network"></i> MSM
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Soluciones</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto" class="btn btn-primary"
+                        style="padding: 0.6rem 1.5rem; font-size: 0.95rem;">Contactar</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Soluciones</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="hero-content fade-in">
+            <h1>Conectando el mundo<br>a tu empresa</h1>
+            <p class="hero-subtitle">Soluciones integrales de telecomunicaciones, networking, cómputo y tecnología para
+                impulsar a las empresas en el sureste de México.</p>
+            <div class="cta-buttons">
+                <a href="#servicios" class="btn btn-primary">
+                    Explorar Soluciones <i data-lucide="arrow-right" style="width: 20px; height: 20px;"></i>
+                </a>
+                <a href="#contacto" class="btn btn-secondary">
+                    Hablar con un Asesor
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section-padding services-section" id="servicios">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-label">Nuestros Servicios y Catálogo</div>
+                <h2 class="section-title">Soluciones que impulsan tu negocio</h2>
+                <p class="section-description">Tecnología de vanguardia y experiencia comprobada para llevar la
+                    infraestructura de tu empresa al siguiente nivel operativo.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Instalación -->
+                <div class="service-card fade-in" data-service="instalacion">
+                    <div class="service-icon"><i data-lucide="settings"></i></div>
+                    <h3>Instalación</h3>
+                    <p>Mano de obra altamente capacitada para despliegues profesionales en todo tipo de ambientes
+                        corporativos. Garantizamos seguridad y resultados superiores.</p>
+                    <a href="#catalogo" class="service-catalog-link">
+                        Ver catálogo <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Mantenimiento -->
+                <div class="service-card fade-in" data-service="mantenimiento">
+                    <div class="service-icon"><i data-lucide="shield"></i></div>
+                    <h3>Mantenimiento</h3>
+                    <p>Programas de mantenimiento preventivo y correctivo para mantener tus sistemas operando al máximo
+                        rendimiento con alta disponibilidad.</p>
+                    <a href="#catalogo" class="service-catalog-link">
+                        Ver catálogo <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Reparación -->
+                <div class="service-card fade-in" data-service="reparacion">
+                    <div class="service-icon"><i data-lucide="wrench"></i></div>
+                    <h3>Reparación</h3>
+                    <p>Diagnóstico experto y reparación especializada de equipos informáticos. Resolvemos problemas
+                        complejos con rapidez y precisión técnica.</p>
+                    <a href="#catalogo" class="service-catalog-link">
+                        Ver catálogo <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Cómputo e Infraestructura -->
+                <div class="service-card fade-in" data-service="computo">
+                    <div class="service-icon"><i data-lucide="laptop-2"></i></div>
+                    <h3>Cómputo & Servidores</h3>
+                    <p>Suministro de equipos, accesorios, estaciones de trabajo y servidores para crear una
+                        infraestructura robusta y escalable en tu organización.</p>
+                    <a href="#catalogo" class="service-catalog-link" data-filter="computo">
+                        Ver productos <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Seguridad Biometrica -->
+                <div class="service-card fade-in" data-service="seguridad">
+                    <div class="service-icon"><i data-lucide="shield-check"></i></div>
+                    <h3>Seguridad y Biometría</h3>
+                    <p>Sistemas de CCTV, cámaras IP, control de acceso biométrico, alarmas y protección perimetral. Tu
+                        seguridad corporativa es nuestra prioridad.</p>
+                    <a href="#catalogo" class="service-catalog-link" data-filter="seguridad">
+                        Ver productos <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Telecomunicaciones -->
+                <div class="service-card fade-in" data-service="redes">
+                    <div class="service-icon"><i data-lucide="wifi"></i></div>
+                    <h3>Redes y Conectividad</h3>
+                    <p>Cableado estructurado, redes inalámbricas, enlaces punto a punto y radiocomunicación.
+                        Conectividad ininterrumpida y sin límites.</p>
+                    <a href="#catalogo" class="service-catalog-link" data-filter="comunicaciones">
+                        Ver productos <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="section-padding catalog-section" id="catalogo">
+        <div class="container">
+
+            <div class="section-header fade-in">
+                <div class="section-label">Nuestro Catálogo</div>
+                <h2 class="section-title">Productos y soluciones tecnológicas</h2>
+                <p class="section-description">Equipos, accesorios e insumos de la más alta calidad para cada necesidad
+                    de tu infraestructura tecnológica.</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="catalog-tabs fade-in" id="catalogTabs">
+                <button class="catalog-tab active" data-category="all">
+                    <i data-lucide="layout-grid"></i> Todos
+                </button>
+                <button class="catalog-tab" data-category="comunicaciones">
+                    <i data-lucide="wifi"></i> Comunicaciones
+                </button>
+                <button class="catalog-tab" data-category="computo">
+                    <i data-lucide="laptop-2"></i> Cómputo
+                </button>
+                <button class="catalog-tab" data-category="videovigilancia">
+                    <i data-lucide="camera"></i> Video Vigilancia
+                </button>
+                <button class="catalog-tab" data-category="consumibles">
+                    <i data-lucide="package"></i> Consumibles
+                </button>
+                <button class="catalog-tab" data-category="energia">
+                    <i data-lucide="zap"></i> Energía
+                </button>
+                <button class="catalog-tab" data-category="seguridad">
+                    <i data-lucide="shield-check"></i> Seguridad Biométrica
+                </button>
+            </div>
+
+            <!-- Category Cards Grid -->
+            <div class="catalog-cards-grid" id="catalogGrid">
+
+                <!-- Comunicaciones -->
+                <div class="catalog-category-card fade-in" data-category="comunicaciones">
+                    <div class="catalog-category-header">
+                        <div class="catalog-cat-icon cat-color-blue">
+                            <i data-lucide="wifi"></i>
+                        </div>
+                        <div>
+                            <h3 class="catalog-cat-title">Comunicaciones</h3>
+                            <p class="catalog-cat-subtitle">Conectividad integral para tu empresa</p>
+                        </div>
+                    </div>
+                    <div class="catalog-cat-body">
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Redes Alámbricas</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="fibra-optica"><i data-lucide="check-circle-2"></i> Fibra Óptica</li>
+                                <li data-product="cableado-estructurado"><i data-lucide="check-circle-2"></i> Cableado
+                                    estructurado</li>
+                                <li data-product="site"><i data-lucide="check-circle-2"></i> SITE</li>
+                                <li data-product="telefonia"><i data-lucide="check-circle-2"></i> Telefonía</li>
+                                <li data-product="nodos-red"><i data-lucide="check-circle-2"></i> Nodos de red</li>
+                            </ul>
+                        </div>
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Redes Inalámbricas</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="accespoint"><i data-lucide="check-circle-2"></i> AccesPoint</li>
+                                <li data-product="enlace-punto-multipunto"><i data-lucide="check-circle-2"></i> Enlaces
+                                    punto a multipunto</li>
+                                <li data-product="enlace-punto-punto"><i data-lucide="check-circle-2"></i> Enlaces punto
+                                    a punto</li>
+                            </ul>
+                        </div>
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Radio-Comunicación</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="antenas"><i data-lucide="check-circle-2"></i> Antenas</li>
+                                <li data-product="repetidoras"><i data-lucide="check-circle-2"></i> Repetidoras</li>
+                                <li data-product="amplificador"><i data-lucide="check-circle-2"></i> Amplificador</li>
+                                <li data-product="radios-moviles"><i data-lucide="check-circle-2"></i> Radios móviles
+                                </li>
+                                <li data-product="walkie-talkies"><i data-lucide="check-circle-2"></i> Walkie Talkies
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary catalog-cta">
+                        Solicitar Información <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Cómputo -->
+                <div class="catalog-category-card fade-in" data-category="computo">
+                    <div class="catalog-category-header">
+                        <div class="catalog-cat-icon cat-color-navy">
+                            <i data-lucide="laptop-2"></i>
+                        </div>
+                        <div>
+                            <h3 class="catalog-cat-title">Cómputo</h3>
+                            <p class="catalog-cat-subtitle">Equipos de alto rendimiento</p>
+                        </div>
+                    </div>
+                    <div class="catalog-cat-body">
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Equipos</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="servidores"><i data-lucide="check-circle-2"></i> Servidores</li>
+                                <li data-product="notebooks"><i data-lucide="check-circle-2"></i> Notebooks</li>
+                                <li data-product="workstation"><i data-lucide="check-circle-2"></i> WorkStation</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary catalog-cta">
+                        Solicitar Información <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Video Vigilancia -->
+                <div class="catalog-category-card fade-in" data-category="videovigilancia">
+                    <div class="catalog-category-header">
+                        <div class="catalog-cat-icon cat-color-orange">
+                            <i data-lucide="camera"></i>
+                        </div>
+                        <div>
+                            <h3 class="catalog-cat-title">Video Vigilancia</h3>
+                            <p class="catalog-cat-subtitle">Seguridad y monitoreo continuo</p>
+                        </div>
+                    </div>
+                    <div class="catalog-cat-body">
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Equipos y Accesorios</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="cables-camaras"><i data-lucide="check-circle-2"></i> Cables para
+                                    cámaras</li>
+                                <li data-product="fuentes-poder-vigilancia"><i data-lucide="check-circle-2"></i> Fuentes
+                                    de poder</li>
+                                <li data-product="camaras-ip"><i data-lucide="check-circle-2"></i> Cámaras IP</li>
+                                <li data-product="nvr"><i data-lucide="check-circle-2"></i> NVR's</li>
+                                <li data-product="dvr"><i data-lucide="check-circle-2"></i> DVR's</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary catalog-cta">
+                        Solicitar Información <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Consumibles -->
+                <div class="catalog-category-card fade-in" data-category="consumibles">
+                    <div class="catalog-category-header">
+                        <div class="catalog-cat-icon cat-color-teal">
+                            <i data-lucide="package"></i>
+                        </div>
+                        <div>
+                            <h3 class="catalog-cat-title">Consumibles</h3>
+                            <p class="catalog-cat-subtitle">Insumos e impresión para tu oficina</p>
+                        </div>
+                    </div>
+                    <div class="catalog-cat-body">
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Almacenamiento</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="dvds"><i data-lucide="check-circle-2"></i> DVD's</li>
+                                <li data-product="cds"><i data-lucide="check-circle-2"></i> CD's</li>
+                            </ul>
+                        </div>
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Impresión</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="toners"><i data-lucide="check-circle-2"></i> Toners de impresora</li>
+                                <li data-product="cintas-impresora"><i data-lucide="check-circle-2"></i> Cintas de
+                                    impresora</li>
+                                <li data-product="cartuchos-tinta"><i data-lucide="check-circle-2"></i> Cartuchos de
+                                    tinta</li>
+                            </ul>
+                        </div>
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Productos Químicos</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="limpiador-pantallas"><i data-lucide="check-circle-2"></i> Limpiador de
+                                    pantallas</li>
+                                <li data-product="espuma-limpiadora"><i data-lucide="check-circle-2"></i> Espuma
+                                    limpiadora</li>
+                                <li data-product="aire-comprimido"><i data-lucide="check-circle-2"></i> Aire comprimido
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary catalog-cta">
+                        Solicitar Información <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Energía -->
+                <div class="catalog-category-card fade-in" data-category="energia">
+                    <div class="catalog-category-header">
+                        <div class="catalog-cat-icon cat-color-yellow">
+                            <i data-lucide="zap"></i>
+                        </div>
+                        <div>
+                            <h3 class="catalog-cat-title">Energía</h3>
+                            <p class="catalog-cat-subtitle">Protección y suministro eléctrico</p>
+                        </div>
+                    </div>
+                    <div class="catalog-cat-body">
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Soluciones de Energía</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="plantas-energia"><i data-lucide="check-circle-2"></i> Plantas de
+                                    energía</li>
+                                <li data-product="fuente-poder"><i data-lucide="check-circle-2"></i> Fuente de Poder
+                                </li>
+                                <li data-product="regulador-voltaje"><i data-lucide="check-circle-2"></i> Regulador de
+                                    voltaje</li>
+                                <li data-product="supresor-picos"><i data-lucide="check-circle-2"></i> Supresor de picos
+                                </li>
+                                <li data-product="no-break"><i data-lucide="check-circle-2"></i> No-Break</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary catalog-cta">
+                        Solicitar Información <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Seguridad Biométrica -->
+                <div class="catalog-category-card fade-in" data-category="seguridad">
+                    <div class="catalog-category-header">
+                        <div class="catalog-cat-icon cat-color-blue">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <div>
+                            <h3 class="catalog-cat-title">Seguridad Biométrica</h3>
+                            <p class="catalog-cat-subtitle">Control de acceso inteligente</p>
+                        </div>
+                    </div>
+                    <div class="catalog-cat-body">
+                        <div class="catalog-subcategory">
+                            <h4 class="catalog-subcat-title">Control de Acceso</h4>
+                            <ul class="catalog-product-list">
+                                <li data-product="barreras-vehiculares"><i data-lucide="check-circle-2"></i> Barreras
+                                    vehiculares</li>
+                                <li data-product="control-asistencias"><i data-lucide="check-circle-2"></i> Control de
+                                    Asistencias</li>
+                                <li data-product="cerraduras-inteligentes"><i data-lucide="check-circle-2"></i>
+                                    Cerraduras inteligentes</li>
+                                <li data-product="lectores-tarjetas"><i data-lucide="check-circle-2"></i> Lectores de
+                                    tarjetas</li>
+                                <li data-product="sensores-proximidad"><i data-lucide="check-circle-2"></i> Sensores de
+                                    proximidad</li>
+                                <li data-product="lectores-biometricos"><i data-lucide="check-circle-2"></i> Lectores
+                                    biométricos</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary catalog-cta">
+                        Solicitar Información <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+
+            </div><!-- end #catalogGrid -->
+        </div><!-- end .container -->
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding about-section" id="nosotros">
+        <div class="container about-content">
+            <div class="about-text fade-in">
+                <div class="section-label">Nuestra Historia</div>
+                <h2 class="section-title">Innovando de forma continua desde 2008</h2>
+                <p>MSM nace en Mérida, Yucatán, fundada por Julio A. Morcillo López, egresado del Tecnológico de Mérida.
+                    Lo que comenzó como un pequeño proyecto ha evolucionado hasta convertirse en líder de hardware y
+                    redes en la región.</p>
+                <p>Hoy somos referencia en soluciones tecnológicas integrales, conectando a numerosas organizaciones al
+                    mundo a través de servicios impecables y un compromiso inquebrantable con la satisfacción total.</p>
+
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">16+</div>
+                        <div class="stat-label">Años de Exp.</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Proyectos Exitosos</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Compromiso</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Mexicana</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-visual fade-in">
+                <div class="visual-grid">
+                    <div class="visual-item">
+                        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800"
+                            alt="Instalación de redes corporativas">
+                    </div>
+                    <div class="visual-item">
+                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=800"
+                            alt="Servidores estructurados">
+                    </div>
+                    <div class="visual-item">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800"
+                            alt="Video vigilancia biometria">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding contact-section" id="contacto">
+        <div class="contact-container">
+            <div class="section-header fade-in">
+                <div class="section-label" style="color: rgba(255,255,255,0.7);">Cotizaciones</div>
+                <h2 class="section-title">Hablemos de tu proyecto</h2>
+                <p class="section-description" style="color: rgba(255,255,255,0.8);">Un asesor experto se pondrá en
+                    contacto contigo inmediatamente.</p>
+            </div>
+
+            <form class="contact-form fade-in" id="contactForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required placeholder="correo@empresa.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Teléfono (Opcional)</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="+52 (999) 000 0000">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Cuéntanos sobre tus requerimientos</label>
+                    <textarea id="mensaje" name="mensaje" required placeholder="¿En qué podemos ayudarte?"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-btn">
+                    Enviar Mensaje <i data-lucide="send" style="width: 18px;"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <a href="#" class="logo" style="margin-bottom: 1rem; color: white;">
+                    <i data-lucide="network"></i> MSM
+                </a>
+                <p style="color: #a0aabf; line-height: 1.5;">Mantenimiento y Servicios de Mérida SA de CV. Conectando el
+                    mundo a tu empresa desde 2008 mediante tecnología e innovación.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Soluciones</h3>
+                <a href="#servicios"><i data-lucide="chevron-right" style="width: 16px;"></i> Cómputo & Redes</a>
+                <a href="#servicios"><i data-lucide="chevron-right" style="width: 16px;"></i> Video Vigilancia</a>
+                <a href="#servicios"><i data-lucide="chevron-right" style="width: 16px;"></i> Mantenimiento</a>
+                <a href="#servicios"><i data-lucide="chevron-right" style="width: 16px;"></i> Telecomunicaciones</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Catálogo</h3>
+                <a href="#catalogo" data-filter="comunicaciones"><i data-lucide="chevron-right"
+                        style="width: 16px;"></i> Comunicaciones</a>
+                <a href="#catalogo" data-filter="computo"><i data-lucide="chevron-right" style="width: 16px;"></i>
+                    Cómputo</a>
+                <a href="#catalogo" data-filter="videovigilancia"><i data-lucide="chevron-right"
+                        style="width: 16px;"></i> Video Vigilancia</a>
+                <a href="#catalogo" data-filter="energia"><i data-lucide="chevron-right" style="width: 16px;"></i>
+                    Energía</a>
+                <a href="#catalogo" data-filter="seguridad"><i data-lucide="chevron-right" style="width: 16px;"></i>
+                    Seguridad Biométrica</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><i data-lucide="map-pin" style="width: 18px;"></i> Calle 31-A #302, Mérida, Yucatán</p>
+                <p><i data-lucide="mail" style="width: 18px;"></i> operaciones@msmdemerida.com</p>
+                <p><i data-lucide="phone" style="width: 18px;"></i> (999) 123 4567</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 MSM - Mantenimiento y Servicios de Mérida. Todos los derechos reservados. Prototipo por Jorge Luis
+                Hernández Farah</p>
+        </div>
+    </footer>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- Product Detail Overlay -->
+    <div id="productDetail" class="service-detail-overlay" aria-hidden="true">
+
+        <button class="service-detail-back" id="productDetailBack">
+            <i data-lucide="arrow-left"></i> Volver al Catálogo
+        </button>
+
+        <div class="service-detail-hero">
+            <img id="productDetailImg" src="" alt="">
+            <div class="service-detail-hero-overlay"></div>
+        </div>
+
+        <div class="service-detail-content">
+            <div class="container">
+                <span class="product-detail-badge" id="productDetailBadge"></span>
+                <h1 class="service-detail-title" id="productDetailTitle"></h1>
+                <p class="service-detail-desc" id="productDetailDesc"></p>
+                <a href="#contacto" class="btn btn-primary" id="productDetailCta">
+                    Solicitar Información <i data-lucide="arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Service Detail Overlay -->
+    <div id="serviceDetail" class="service-detail-overlay" aria-hidden="true">
+
+        <button class="service-detail-back" id="serviceDetailBack">
+            <i data-lucide="arrow-left"></i> Volver a Servicios
+        </button>
+
+        <div class="service-detail-hero">
+            <img id="serviceDetailImg" src="" alt="">
+            <div class="service-detail-hero-overlay"></div>
+        </div>
+
+        <div class="service-detail-content">
+            <div class="container">
+                <div class="service-detail-icon" id="serviceDetailIcon">
+                    <i id="serviceDetailIconEl"></i>
+                </div>
+                <h1 class="service-detail-title" id="serviceDetailTitle"></h1>
+                <p class="service-detail-desc" id="serviceDetailDesc"></p>
+                <a href="#contacto" class="btn btn-primary service-detail-cta" id="serviceDetailCta">
+                    Solicitar este servicio <i data-lucide="arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Initialize Custom Scripts & Icons -->
+    <script src="app.js"></script>
+    <script>
+        // Init Lucide after DOM Load (fallback)
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
